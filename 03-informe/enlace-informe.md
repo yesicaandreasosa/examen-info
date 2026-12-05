@@ -1,4 +1,7 @@
 # Informe del módulo
+[informe_lanzamiento_tres_fronteras (1).pdf](https://github.com/user-attachments/files/35901981/informe_lanzamiento_tres_fronteras.1.pdf)
+[informe_lanzamiento_tres_fronteras (1).docx](https://github.com/user-attachments/files/35901980/informe_lanzamiento_tres_fronteras.1.docx)
+
 
 - **Enlace a Google Docs (cualquier persona con el enlace puede ver):**
 - **Archivo subido:** `03-informe/informe.pdf`
