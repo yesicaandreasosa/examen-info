@@ -1,5 +1,5 @@
 # Fuentes de investigación (Perplexity)
-
+adjunto link[[link](https://www.perplexity.ai/session/db4224bf-3833-4297-8729-a81dd27e3157?preview=1)]
 Mínimo 3 búsquedas. Una sección por búsqueda.
 
 ## Búsqueda 1
