@@ -1,7 +1,7 @@
 # Presentación en Gamma
 
 - **Enlace público 
-adjunto presentacion:[[presentacionh](ttps://gamma.app/docs/Exportacion-de-yerba-mate-organica-premium-a-Asuncion-kw6z5c7uvctcgy1)]  
+adjunto presentacion: [[Mi Presentacion](https://gamma.app/docs/Exportacion-de-yerba-mate-organica-premium-a-Asuncion-kw6z5c7uvctcgy1 )]
 ## Estructura obligatoria (6 láminas)
 1. Portada (módulo, nombre, tecnicatura)
 2. Contexto del caso y pregunta del módulo
